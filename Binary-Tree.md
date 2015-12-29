@@ -1,7 +1,7 @@
-# Summary
+## Summary
 Usually there are two approaches to solve binary tree problems - `top-down` and `bottom-up`.
-# Max Sum
-### Find the sub-tree with max sum
+## Max Sum
+##### Find the sub-tree with max sum
 ```java
 //max should be passed by reference
 //max[0] here is to hack
