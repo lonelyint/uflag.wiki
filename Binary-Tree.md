@@ -1,3 +1,5 @@
+# Summary
+Usually there are two approaches to solve binary tree problems - `top-down` and `bottom-up`.
 # Max Sum
 + Find the sub-tree with max sum
 ```java
