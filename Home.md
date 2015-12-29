@@ -1,1 +1,1 @@
-(Binary Tee)[Binary Tree]
+[Binary Tree](Binary Tree)
