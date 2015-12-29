@@ -1,7 +1,7 @@
 # Summary
 Usually there are two approaches to solve binary tree problems - `top-down` and `bottom-up`.
 # Max Sum
-+ Find the sub-tree with max sum
+1. Find the sub-tree with max sum
 ```java
 //max should be passed by reference
 //max[0] here is to hack
@@ -19,5 +19,6 @@ private int helper(TreeNode tn, int[] max){
     return total;
 }
 ```
-+ Find the path from root to leaf with max sum
-+ Find any path with max sum
+
+2. Find the path from root to leaf with max sum
+3. Find any path with max sum
