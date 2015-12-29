@@ -17,7 +17,7 @@ public int[] twoSum(int[] nums, int target) {
     return rlt;
 }
 ```
-_Variation 1_: if the same element could be used twice
+_Variation 1_: The same element could be used twice
 ```java
 public int[] twoSum_v1(int[] nums, int target) {
     HashMap<Integer, Integer> hm = new HashMap<>();
@@ -34,3 +34,4 @@ public int[] twoSum_v1(int[] nums, int target) {
     return rlt;
 }
 ```
+**Variation 2**: Input array is sorted
