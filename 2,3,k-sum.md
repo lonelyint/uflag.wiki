@@ -35,3 +35,21 @@ public int[] twoSum_v1(int[] nums, int target) {
 }
 ```
 _**Variation 2**_: Input array is sorted
+```java
+public int[] twoSum(int[] numbers, int target) {
+    int[] rlt = new int[2];
+    int start = 0, end = numbers.length-1;
+    while(start < end){
+        int trial = numbers[start] + numbers[end];
+        if(trial < target) start++;
+        else if(trial > target) end--;
+        else {
+            rlt[0] = start+1;
+            rlt[1] = end+1;
+            return rlt;
+        }
+    }
+    return rlt;
+}
+```
+## 3-Sum
