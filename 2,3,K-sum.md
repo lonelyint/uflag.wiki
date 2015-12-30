@@ -53,11 +53,10 @@ public int[] twoSum(int[] numbers, int target) {
 }
 ```
 ## 3-Sum
+two pointer
+How to handle the duplicate element like ...,1,1,1,...?
+Let i/head/tail be the first element encountered, perform check, then move to the next different element. It is not right to move the last one of the dup. elements
 ```java
-//two pointer
-//how to handle the duplicate element like ...,1,1,1,...?
-//let i/head/tail be the first element encountered, perform check, then move to the next different element
-//it is not right to move the last one of the dup. elements
 public List<List<Integer>> threeSum(int[] nums) {
     List<List<Integer>> rlt = new ArrayList<>();
     if(nums.length < 3) return rlt;
