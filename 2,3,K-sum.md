@@ -53,3 +53,36 @@ public int[] twoSum(int[] numbers, int target) {
 }
 ```
 ## 3-Sum
+```java
+public List<List<Integer>> threeSum(int[] nums) {
+    List<List<Integer>> rlt = new ArrayList<>();
+    if(nums.length < 3) return rlt;
+    Arrays.sort(nums);
+    for(int i=0;i<nums.length-2;i++){
+        if(i==0 || nums[i]!=nums[i-1]){
+            int target = -nums[i];
+            int head = i+1, tail = nums.length-1;
+            while(head < tail){
+                if(nums[head]+nums[tail] < target) {
+                    while(head<tail && nums[head+1] == nums[head]) head++;
+                    head++;
+                } else if(nums[head]+nums[tail] > target) {
+                    while(head<tail && nums[tail-1] == nums[tail]) tail--;
+                    tail--;
+                } else {
+                    List<Integer> ar = new ArrayList<>();
+                    ar.add(nums[i]);
+                    ar.add(nums[head]);
+                    ar.add(nums[tail]);
+                    rlt.add(ar);
+                    while(head<tail && nums[head+1] == nums[head]) head++;
+                    head++;
+                    while(head<tail && nums[tail-1] == nums[tail]) tail--;
+                    tail--;
+                }
+            }
+        }
+    }
+    return rlt;
+}
+```
