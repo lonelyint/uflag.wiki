@@ -54,6 +54,7 @@ public int[] twoSum(int[] numbers, int target) {
 ```
 ## 3-Sum
 `two pointers`
+
 How to handle the duplicate element like `...,1,1,1,...`?
 + Let i/head/tail be the first element encountered, perform check, then move to the next different element. 
 + It is not right to move the last one of the dup. elements
