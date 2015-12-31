@@ -36,7 +36,7 @@ class Contact {
 }
 
 public class GroupContacts {
-
+    //group by each email, union all contacts having the same contact
     public List<List<Contact>> group(Contact[] contacts) {
         List<List<Contact>> rlt = new ArrayList<>();
         int n = contacts.length;
