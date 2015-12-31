@@ -10,6 +10,7 @@ public boolean validTree(int n, int[][] edges) {
         wk[aa] = bb;
     }
     
+    //check if there is more than one root
     int cnt=0;
     for(int i=0;i<n;i++){
         if(wk[i]==i) cnt++;
