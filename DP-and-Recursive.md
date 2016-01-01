@@ -1,3 +1,4 @@
+**[Very good blog about DP](http://www.cppblog.com/menjitianya/archive/2015/10/23/212084.html)**
 ##### Regular Expression Matching
 ```java
 //recursive
