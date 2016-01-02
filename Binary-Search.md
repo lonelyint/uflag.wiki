@@ -43,3 +43,29 @@ public int mySqrt(int x) {
     return -1;
 }
 ```
+###### Search in Rotated Array (Dup. elements)
+```java
+public boolean search(int[] nums, int target) {
+    int s = 0, e = nums.length-1;
+    while(s <= e){
+        while(s<=e && nums[s]==nums[e]) s++;
+        
+        int mid = (s+e)/2;
+        if(target == nums[mid]) return true;
+        if(nums[mid] > nums[e]){
+            if(target<nums[mid] && target >= nums[s]) {
+                e = mid-1;
+            } else{
+                s = mid+1;
+            }
+        } else {
+            if (target>nums[mid] && target <= nums[e]){
+                s = mid+1;    
+            } else {
+                e = mid-1;
+            }
+        }
+    }
+    return false;
+}
+```
