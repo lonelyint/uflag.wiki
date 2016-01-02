@@ -1,5 +1,6 @@
 ###### Word Ladder
 ```java
+//this class is used to store the number of steps so far
 class LadderNode{
     String word;
     int steps;
@@ -26,10 +27,10 @@ public class Solution {
                         String ns=new String(sarr);
                         if(hs.contains(ns)) {
                             q.offer(new LadderNode(ns, ln.steps+1));
-                            hs.remove(ns);
+                            hs.remove(ns); //need to remove after adding to queue
                         }
                     }
-                    sarr[i] = ctmp;
+                    sarr[i] = ctmp; //remember to set it back
                 }
             }
         }
