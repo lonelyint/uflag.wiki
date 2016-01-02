@@ -48,8 +48,7 @@ public int mySqrt(int x) {
 public boolean search(int[] nums, int target) {
     int s = 0, e = nums.length-1;
     while(s <= e){
-        while(s<=e && nums[s]==nums[e]) s++;
-        
+        while(s<=e && nums[s]==nums[e]) s++; //remove the dup.
         int mid = (s+e)/2;
         if(target == nums[mid]) return true;
         if(nums[mid] > nums[e]){
