@@ -1,7 +1,7 @@
 ###### Types of two pointers
 `fast & slow` and `head & tail`
 
-one for each array
+`one` for each array
 ###### Min. Size of Subarray
 ```java
 public int minSubArrayLen(int s, int[] nums) {
