@@ -5,7 +5,7 @@ http://www.geeksforgeeks.org/bipartite-graph/
 1. [LC] Search for a range
 1. Find the size of longest palindrome **subset** of an array
 1. [LC] Combination Sum
-1. Check if two Binary Tree identical
+1. Check if two Binary Tree identical  
 ```c
 bool tree_compare (const node* t1, const node* t2)
 {
