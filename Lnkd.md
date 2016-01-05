@@ -8,7 +8,7 @@ http://www.geeksforgeeks.org/bipartite-graph/
 1. Check if two BST identical
 1. Isomorphic String
 1. [LC] 整数分解全部解。n=12, return 12*1, 6*2, 4*3, 3*2*2
-1. Nested integer weighted sum. `{1,{4,5},{3,{8,9}}}` return `1*3+4*2+5*2+3*2+8*1+9*1`
+1. [LC 254]Nested integer weighted sum. `{1,{4,5},{3,{8,9}}}` return `1*3+4*2+5*2+3*2+8*1+9*1`
 1. Design data structure, with `add(e), remove(e), removeRandom(e)` in o(1) time
 1. Design a stack with find middle operation (GfG)
 1. Given a tournament tree, find the 2nd smallest element
