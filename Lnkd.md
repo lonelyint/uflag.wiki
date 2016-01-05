@@ -15,3 +15,22 @@ http://www.geeksforgeeks.org/bipartite-graph/
 1. File class iterator
 1. Shuffle cards in place
 1. Return the smallest char. that is strictly larger than the search character,  e.g. `[c,f,h,j,p], a => c`
+1. [LC] Max. number of points in a line
+1. Undirected graph, two nodes s and t, determine if the distance between s and t <= 3. (distance = shortest path between s and t)
+1. Java blocking queue
+1. Mirror a Tree
+1. [LC] K nearest points
+1. [LC] Text Justification
+1. [LC] Pow(x, n)
+1. BST with parent pointer, find lowest common ancestor
+1. Flatten the linked list (the node could have up/down arrows)
+1. [LC] Array product without itself
+1. Rolling hashing
+1. Tree level order traversal
+1. Web-based hangman design
+1. Roman to Integer
+1. Count and say
+1. Integer to english
+1. Write through and write back cache
+1. Sorted array, find the number of duplicate elements (given element)
+1. 
