@@ -1,6 +1,7 @@
 1. Combine two sorted arrays and remove duplicates
 1. Check whether a given graph is Bipartite or not  
-http://www.geeksforgeeks.org/bipartite-graph/
+http://www.geeksforgeeks.org/bipartite-graph/  
+Use double linked list for stack implementation, while maintain a pointer pointing to the mid node.
 1. Maximum Product Subarray
 1. [LC] Search for a range
 1. Find the size of longest palindrome **subset** of an array
