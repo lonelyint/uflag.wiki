@@ -14,5 +14,4 @@ http://www.geeksforgeeks.org/bipartite-graph/
 1. Given a tournament tree, find the 2nd smallest element
 1. File class iterator
 1. Shuffle cards in place
-1. Return the smallest char. that is strictly larger than the search char.  
-`[c,f,h,j,p], a => c`
+1. Return the smallest char. that is strictly larger than the search character,  e.g. `[c,f,h,j,p], a => c`
