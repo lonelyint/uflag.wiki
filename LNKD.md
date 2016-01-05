@@ -33,8 +33,9 @@ Use double linked list for stack implementation, while maintain a pointer pointi
 1. Tree level order traversal
 1. Web-based hangman design
 1. Roman to Integer
-1. Count and say
-1. Integer to english
+1. Count and Say
+1. Integer to English
 1. Write through and write back cache
 1. Sorted array, find the number of duplicate elements (given element)
 1. Word Distance I II III
+1. Binary Tree serialization and de-serialization
