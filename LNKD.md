@@ -36,7 +36,8 @@ Use double linked list for stack implementation, while maintain a pointer pointi
 1. BST with parent pointer, find lowest common ancestor
 1. Deep iterator. Flatten the linked list (the node could have up/down arrows)
 1. [LC] Array product without itself
-1. Rolling hashing
+1. Rolling hashing  
+Used to find pattern
 1. Tree level order traversal
 1. Web-based hangman design
 1. Roman to Integer
