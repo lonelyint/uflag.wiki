@@ -8,15 +8,14 @@
 `mid=s+(e-s)/2` or `mid=s+(e-s)/2+1` or `mid=s+(e-s+1)/2`
 ###### Square Root
 ```java
-public int mySqrt(int x) {
-    int s = 0, e = x;
+public int mySqrt(int t) {
+    int s=1, e=t;
     while(s<e){
-        int mid = s+(e-s)/2+1;
-        if(mid < x/mid) s= mid;
-        else if(mid > x/mid) e = mid-1;
-        else return mid;
+		int mid = s+(e-s)/2;
+		if(mid<t/mid) s=mid+1;
+		else e=mid;
     }
-    return s;
+    return s==t/s?s:s-1;
 }
 ```
 ###### Search in Rotated Array
