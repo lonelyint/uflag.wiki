@@ -19,6 +19,6 @@ private int helper(TreeNode tn, int[] max){
 }
 ```
 
-* Find the path from root to leaf with max sum
-* Find any path with max sum  
-* Lowest Common Ancestor with parent pointer
+###### Find the path from root to leaf with max sum
+###### Find any path with max sum  
+###### Lowest Common Ancestor with parent pointer
