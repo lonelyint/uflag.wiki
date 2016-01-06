@@ -80,3 +80,29 @@ public int findMin(int[] nums) {
     return nums[e];
 }
 ```
+###### Search for Range
+```java
+public int[] searchRange(int[] nums, int target) {
+    int upper=0, lower=0;
+    int s=0,e=nums.length-1;
+    while(s<e){
+        int mid = s+(e-s)/2;
+        if(nums[mid] < target) s=mid+1;
+        else e = mid;
+    }
+    if(nums[s] != target) return new int[]{-1, -1};
+    lower = s;
+    
+    s=0;
+    e=nums.length-1;
+    while(s<e){
+        int mid = s+(e-s+1)/2;
+        if(nums[mid] > target) e=mid-1;
+        else s = mid;
+    }
+    if(nums[s] != target) return new int[]{-1, -1};
+    upper = s;
+    
+    return new int[]{lower, upper};
+}
+```
