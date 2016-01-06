@@ -59,7 +59,7 @@ Used to find pattern
 嵌套map或是空的map. 实现一个iterator来遍历这个map里面的所有element。 就是类
 似树遍历一样的方法
 
-4. Find an element occurs more than n/3 times in array. 
+4. [LC - Majority element] Find an element occurs more than n/3 times in array. 
 
 5.后缀波兰表达式STRING转换为中缀表达式的STRING。
 这题本来很简单，但我可能算错了。纠结的地方是a,b,+,c,/ 
