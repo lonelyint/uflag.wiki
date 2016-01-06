@@ -19,6 +19,12 @@ Use double linked list for stack implementation, while maintain a pointer pointi
 1. Given a tournament tree, find the 2nd smallest element
 1. File class iterator
 1. Shuffle cards in place
+```java  
+  //To shuffle an array a of n elements (indices 0..n-1):
+  for i from n - 1 downto 1 do
+       j = random integer with 0 <= j <= i
+       exchange a[j] and a[i]
+```
 1. Return the smallest char. that is strictly larger than the search character,  e.g. `[c,f,h,j,p], a => c`
 1. [LC] Max. number of points in a line
 1. Undirected graph, two nodes s and t, determine if the distance between s and t <= 3. (distance = shortest path between s and t)
@@ -606,6 +612,5 @@ print tree by level(LC)
 reverse words in a string(LC)
 设计在线日历系统，不擅长这个，跟他们说我先不考虑时区问题，之后再考虑，然后后
 来答的乱七八糟的也没时间考虑了。
-
 
 
