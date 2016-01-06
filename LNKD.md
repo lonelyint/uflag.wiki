@@ -28,7 +28,7 @@ Use double linked list for stack implementation, while maintain a pointer pointi
 1. Return the smallest char. that is strictly larger than the search character,  e.g. `[c,f,h,j,p], a => c`
 1. [LC] Max. number of points in a line
 1. Undirected graph, two nodes s and t, determine if the distance between s and t <= 3. (distance = shortest path between s and t)
-1. Java blocking queue
+1. Java **thread safe blocking queue**
 1. Mirror a Tree
 1. [LC] K nearest points
 1. [LC] Text Justification
