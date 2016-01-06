@@ -4,7 +4,8 @@ http://www.geeksforgeeks.org/bipartite-graph/
 1. Maximum Product Subarray
 1. [LC] Search for a range
 1. Find the size of longest palindrome **subset** of an array
-1. [LC] Combination Sum
+1. [LC] Combination Sum  
+Recursive
 1. Check if two Binary Trees are identical    
 1. Isomorphic String
 1. [LC 254] 整数分解全部解。n=12, return 12*1, 6*2, 4*3, 3*2*2  
