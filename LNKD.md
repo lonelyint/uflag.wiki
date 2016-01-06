@@ -28,7 +28,7 @@ Use double linked list for stack implementation, while maintain a pointer pointi
 1. [LC] Text Justification
 1. [LC] Pow(x, n)
 1. BST with parent pointer, find lowest common ancestor
-1. Flatten the linked list (the node could have up/down arrows)
+1. Deep iterator. Flatten the linked list (the node could have up/down arrows)
 1. [LC] Array product without itself
 1. Rolling hashing
 1. Tree level order traversal
