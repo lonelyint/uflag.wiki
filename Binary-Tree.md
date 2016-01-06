@@ -1,6 +1,6 @@
-## Summary
+### Summary
 Usually there are two approaches to solve binary tree problems - `top-down` and `bottom-up`.
-## Max Sum
+### Max Sum
 ###### Find the sub-tree with max sum
 ```java
 //max should be passed by reference
@@ -22,3 +22,5 @@ private int helper(TreeNode tn, int[] max){
 
 * Find the path from root to leaf with max sum
 * Find any path with max sum
+### Others
+* Lowest Common Ancestor with parent pointer
